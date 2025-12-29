@@ -1,4 +1,4 @@
-\# PHP Web Application Project
+# PHP Web Application Project
 
 
 
@@ -10,7 +10,7 @@ The project demonstrates server-side web development concepts including request 
 
 
 
-\## Features
+## Features
 
 \- Server-side logic using PHP
 
@@ -22,7 +22,7 @@ The project demonstrates server-side web development concepts including request 
 
 
 
-\## Technologies Used
+## Technologies Used
 
 \- PHP
 
@@ -31,18 +31,7 @@ The project demonstrates server-side web development concepts including request 
 \- Web server environment (e.g., Apache via XAMPP/WAMP)
 
 
-
-\## How to Run
-
-1\. Place the project folder inside your web server directory (e.g., `htdocs`).
-
-2\. Start Apache using XAMPP or a similar tool.
-
-3\. Open the project in a browser using `http://localhost/`.
-
-
-
-\## Academic Context
+## Academic Context
 
 This project was completed as part of my academic studies.
 
