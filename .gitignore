@@ -1,0 +1,17 @@
+# Environment / config
+.env
+.env.local
+
+# Vendor (if composer used)
+vendor/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
